@@ -1,0 +1,33 @@
+.tab-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-bottom: 1px solid #bdbdbd;
+  margin-bottom: 18px;
+}
+
+.tab-button {
+  position: relative;
+  background: transparent;
+  border: none;
+  padding: 15px 0;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 17px;
+  color: #333333;
+  cursor: pointer;
+  text-align: center;
+}
+
+.tab-button.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 89px;
+  max-width: 80%;
+  height: 4px;
+  background-color: #2f80ed;
+  border-radius: 4px 4px 0 0;
+}

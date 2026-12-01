@@ -1,0 +1,16 @@
+.todo-container {
+  max-width: 608px;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+}
+
+.todo-title {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 42px;
+  letter-spacing: -0.045em;
+  color: #333333;
+  text-align: center;
+  margin: 0 0 48px 0;
+}
